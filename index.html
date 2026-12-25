@@ -4,6 +4,20 @@
 header,.row,button,.brand{display:flex;align-items:center;gap:12px}header,.row{justify-content:space-between}header{padding:20px 5%;border-bottom:1px solid #ffffff14}.brand{font:bold italic 23px Arial;letter-spacing:-1px}.brand svg{width:37px}small,p,footer{color:#a7a7ae}small,.tag{font:bold 11px monospace;letter-spacing:1.4px}.tag,b,output{color:var(--a)}main{width:min(1080px,92%);margin:auto;padding:40px 0}#gate{min-height:calc(100svh - 85px);display:grid;place-items:center}.panel,#shell{background:#15161b;border:1px solid #ffffff16;border-radius:22px;overflow:hidden;box-shadow:0 24px 65px #0004}#shell{display:grid;grid-template-columns:1.15fr 1fr;width:min(100%,980px)}
 #art{background:#291811;position:relative;isolation:isolate;display:flex;align-items:end;padding:8%}canvas{width:100%;height:100%;position:absolute;inset:0;z-index:-1}h1,h2,h3,p{margin:0}h1{font:italic 1000 clamp(48px,6vw,84px)/.97 Arial;letter-spacing:-4px}h2{font-size:30px;letter-spacing:-1px}h3{font-size:19px}p{font-size:14px;margin:6px 0 22px}#login{padding:55px 11%}label{display:block;margin:18px 0 7px;font-size:14px;font-weight:550}input,select,button,.upload{font:inherit;color:inherit;background:#0e0f13;border:1px solid #34353d;border-radius:11px;padding:13px;width:100%;min-width:0}input,select{font-size:16px}#q{flex:1}#find .primary{flex:none}input:focus,select:focus{outline:2px solid var(--a)}button,.upload{cursor:pointer;width:auto;justify-content:center;font-weight:650;font-size:14px;white-space:nowrap;background:#23242a}button:hover,.upload:hover{filter:brightness(1.18)}.primary{background:linear-gradient(110deg,#ff933c,#ff6323);color:#160d07;border:none;padding:15px 22px}#login .primary{width:100%;margin-top:26px}.field{position:relative}#eye{position:absolute;right:2px;top:2px;background:transparent;border:0;color:#aaa}#pw{padding-right:55px}input[type=checkbox]{width:16px;height:16px;vertical-align:middle;margin:0 6px 1px 0}.err{color:#ffa57b;font-size:14px;margin-top:10px}#find{position:relative;margin:24px 0 10px}#matches{position:absolute;top:105%;width:100%;z-index:3;background:#202127;border-radius:12px;box-shadow:0 18px 45px #0009}#matches button{width:100%;justify-content:start;background:transparent;border:none}#matches button:hover{background:#3c302b}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}.panel{padding:26px}.slider{margin-top:17px}output{font:bold 19px monospace}input[type=range]{display:block;padding:0;margin:7px 0;height:18px}#map{position:relative;touch-action:none;cursor:crosshair;margin:17px 0;background:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px),radial-gradient(#33231e,#0b0c10);background-size:10% 20%,10% 20%,cover;border-radius:12px;outline:1px solid #ffffff22;overflow:hidden}#photo{position:absolute;width:100%;height:100%;pointer-events:none}#mark{position:absolute;transform:translate(-50%,-50%);border:2px solid var(--a);border-radius:50%;box-shadow:0 0 18px #ff702955;background:#ff792e26;aspect-ratio:1}#mark:before,#mark:after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:1px;width:220vw;background:#ff9b52}#mark:after{width:1px;height:120vh}.row>*{min-width:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair label{margin:0;color:#b8b8c1}.pair input{margin-top:5px;padding:9px}#device{overflow-wrap:anywhere}.upload{text-align:center;margin:10px 0}details{margin:16px 0}summary{cursor:pointer;color:#ffab75}footer{font-size:13px}#logout{padding:9px 13px}#notice{color:#ffb879}#custom{padding:18px;margin-top:15px}#custom button{margin-top:15px}#custom select{margin:10px 0}
 @media(max-width:760px){.grid,#shell{grid-template-columns:1fr}#gate{padding:18px 0}#shell{max-width:440px}#art{height:190px;padding:20px}#login,.panel{padding:22px}h1{font-size:44px;letter-spacing:-2px}header{padding:14px 5%}h2{font-size:24px}#find{gap:6px}.primary{padding:15px}main{padding:22px 0}#art small{display:none}.brand{font-size:20px}#art canvas{object-fit:cover;object-position:center 34%}#login p{margin-bottom:10px}}
+body{background:radial-gradient(ellipse at 88% 0%,#341b12,transparent 45%),#0a0b0e}
+#app{padding-top:22px}.hero{padding:32px 4%;position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(108deg,#201e20 12%,#321d17 57%,#a53911);border:1px solid #ff98412e}
+.hero:after{content:"";position:absolute;right:-30px;top:-88px;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,#ffab64 2%,transparent 2.5% 22%,#ff8c48 22.5% 23%,transparent 23.5% 49%,#ff8c48 50%,transparent 50.5%),repeating-conic-gradient(#ffab64 0deg 1deg,transparent 1deg 6deg);mask:radial-gradient(circle,#000 3%,transparent 3% 21%,#000 21% 25%,transparent 25% 48%,black 48% 54%,transparent 54% 60%,black 60%);opacity:.8}
+.hero h2{font-size:clamp(28px,4vw,43px);letter-spacing:-1.5px}.hero span{color:var(--a)}.hero footer{color:#dad2cc;max-width:72%}
+.lookup,#tune{padding:22px 26px;margin-top:18px;background:#16171c;border:1px solid #ffffff14;border-radius:20px}
+h3 b{font:600 13px monospace;margin-right:6px}#clear,#neutral{font-size:13px;background:transparent;padding:7px 12px}
+#systems,#flags{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+#systems button,#flags button{font-size:14px;border-radius:30px;padding:10px 16px;color:#ddd}
+#systems .on,#flags .on{color:#ff9d5a;background:#392319;border-color:#d76a29}
+.filters{display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:10px}#find{margin-top:11px}#matches{max-height:280px;overflow:auto}#matches button{white-space:normal;text-align:left}#notice:not(:empty){margin-top:16px}#flags button:before{content:'+'}#flags button.on:before{content:'✓'}#explain{line-height:1.7;color:#c3bdb8}#map{max-width:100%}#device{font-size:22px}
+@media(max-width:760px){.lookup,#tune,.panel{padding:16px}.hero{padding:24px 16px}.hero:after{right:-180px;opacity:.44}.hero>*{position:relative;z-index:1}.filters{grid-template-columns:1fr 1fr}#pick{grid-column:span 2}#flags{display:grid;grid-template-columns:1fr 1fr}#flags button,#systems button{padding:10px 7px;font-size:13px;gap:5px;white-space:normal}#systems button{flex:1}#find input{padding:12px 8px}#find button{padding:14px 10px}h3{font-size:17px}#neutral{padding:7px}.hero footer{max-width:85%}#result .row button{flex-shrink:0}}
+.actions{display:flex;gap:10px;margin-top:14px}#every{padding:7px 14px;color:#ffb47a;border-color:#824224;background:#372117;font-size:13px}#systems button{min-width:0;flex:1;padding:10px 4px}
+@media(max-width:520px){#systems{gap:4px}#systems button{font-size:12px;padding:11px 1px}#systems button:nth-child(2){flex:1.4}}
+#hint{color:#ffbe8d;margin-top:10px}
 </style>
 <header><div class="brand"><svg viewBox="0 0 40 36" fill="#ff792e"><path d="M1 4H38L32 13H20L9 32H0L11 13H6ZM24 17H32L23 32H15Z"/></svg>SENSI <b>VN</b></div><small id="by">ĐỨC THỊNH VN</small><button id="logout" hidden>Đăng xuất ↗</button></header>
 <main id="gate"><div id="shell"><section id="art"><canvas width="1000" height="1100" id="scene"></canvas><div><small>ĐỨC THỊNH VN &nbsp; / &nbsp; FREE FIRE</small><h1>SENSI<b>.</b><br>STUDIO</h1></div></section>
@@ -11,17 +25,20 @@ header,.row,button,.brand{display:flex;align-items:center;gap:12px}header,.row{j
 <label for="user">Tài khoản</label><input id="user" type="text" autocomplete="username" autocapitalize="none" required placeholder="Nhập tài khoản">
 <label for="pw">Mật khẩu</label><div class="field"><input id="pw" type="password" autocomplete="current-password" required placeholder="Nhập mật khẩu"><button id="eye" type="button">Hiện</button></div>
 <label><input type="checkbox" id="keep" checked> Ghi nhớ đăng nhập</label><div class="err" id="error" role="alert"></div><button class="primary">Đăng nhập &nbsp; →</button></form></div></main>
-<main hidden id="app"><div class="tag">FREE FIRE &nbsp; / &nbsp; ANDROID + iOS</div><h2>Tra cứu độ nhạy</h2>
-<form class="row" id="find"><input id="q" autocomplete="off" placeholder="Nhập tên máy…" aria-label="Tên điện thoại" maxlength="90" required><button class="primary">Tìm kiếm</button><div id="matches"></div></form>
-<footer id="count"></footer>
-<form id="custom" hidden class="panel"><h3 id="unknown" style="overflow-wrap:anywhere"></h3><p>Chưa có thông số cho tên này. Chọn ảnh chụp ngang toàn màn hình hoặc nhập kích thước ảnh để tính gợi ý.</p><label class="upload">Chọn ảnh HUD ngang<input type="file" hidden accept="image/*" id="newimage"></label><button type="button" id="auto">Dùng màn hình máy đang mở</button><p>Ước tính theo trình duyệt. Ảnh gốc cho tọa độ chính xác hơn.</p><div class="pair"><label>Chiều ngang (px)<input id="w" type="number" required min="2" max="30000"></label><label>Chiều cao (px)<input id="h" type="number" required min="2" max="30000"></label></div><button class="primary">Tính theo màn hình</button></form>
-<div id="notice" role="status"></div><section id="result"><div class="row" style="margin-top:28px"><div><h3 id="device"></h3><footer id="res"></footer></div><button id="reset">Đặt lại</button></div>
-<div class="grid"><section class="panel"><div class="row"><h3>Độ nhạy</h3><small>0 — 200</small></div><div id="sliders"></div></section>
-<section class="panel"><div class="row"><h3>Nút bắn</h3><small id="status">GỢI Ý</small></div><div id="size"></div><div id="map"><img id="photo" hidden alt=""><div id="mark"></div></div>
+<main hidden id="app"><section class="hero"><div class="tag">ĐỨC THỊNH VN &nbsp; / &nbsp; FREE FIRE</div><h2>Tra cứu độ nhạy<span>.</span></h2><footer>Chọn thiết bị, căn tọa độ và tinh chỉnh theo cách bạn chơi.</footer></section>
+<section class="lookup"><div class="row"><h3><b>01</b> Thiết bị</h3><button id="clear">Chọn lại</button></div>
+<div id="systems"><button data-os="" class="on">Tất cả</button><button data-os="Android">Android</button><button data-os="iOS">iPhone</button><button data-os="iPadOS">iPad</button><button data-os="PC">PC</button></div>
+<div class="filters"><select aria-label="Hãng" id="brand"></select><select aria-label="Dòng" id="line"></select><select aria-label="Tên máy" id="pick"></select></div><form class="row" id="find"><input id="q" autocomplete="off" placeholder="Hoặc gõ tên máy…" aria-label="Tên máy hoặc độ phân giải" maxlength="90" required><button class="primary">Tìm kiếm</button><div id="matches"></div></form>
+<footer id="hint"></footer><footer id="count"></footer></section>
+<form id="custom" hidden class="panel"><h3 id="unknown" style="overflow-wrap:anywhere"></h3><p>Chưa có độ phân giải cho mẫu này. Chọn ảnh chụp ngang toàn màn hình hoặc nhập kích thước ảnh để tính gợi ý.</p><label class="upload">Chọn ảnh HUD ngang<input type="file" hidden accept="image/*" id="newimage"></label><button type="button" id="auto">Dùng màn hình máy đang mở</button><p>Ước tính theo trình duyệt. Ảnh gốc cho tọa độ chính xác hơn.</p><div class="pair"><label>Chiều ngang (px)<input id="w" type="number" required min="2" max="30000"></label><label>Chiều cao (px)<input id="h" type="number" required min="2" max="30000"></label></div><button class="primary">Tính theo màn hình</button></form>
+<div id="notice" aria-live="polite" role="status"></div><section id="result"><div class="row" style="margin-top:28px"><div><h3 id="device"></h3><footer id="res"></footer><footer id="specific"></footer></div><button id="reset">Đặt lại</button></div>
+<section id="tune" class="panel"><div class="row"><h3><b>02</b> Tình trạng khi chơi</h3></div><div class="actions"><button id="every">Chọn tất cả</button><button id="neutral">Bỏ chọn</button></div><div id="flags"></div><footer id="explain"></footer></section>
+<div class="grid"><section class="panel"><div class="row"><h3><b>03</b> Độ nhạy</h3><small>0 — 200</small></div><div id="sliders"></div></section>
+<section class="panel"><div class="row"><h3><b>04</b> Nút bắn</h3><small id="status">GỢI Ý</small></div><div id="size"></div><div id="map"><img id="photo" hidden alt=""><div id="mark"></div></div>
 <div class="pair"><label>X · ngang (px)<input type="number" min="0" id="x"></label><label>Y · dọc (px)<input type="number" min="0" id="y"></label></div>
 <label class="upload">＋ Chọn ảnh HUD để đo<input id="file" hidden type="file" accept="image/*"></label><footer>Chạm hoặc kéo đến tâm nút bắn. X tăng sang phải, Y tăng xuống dưới, bắt đầu từ (0, 0) ở góc trên trái. Ảnh chỉ xử lý trên máy.</footer></section></div>
 <div class="row"><footer id="saved" role="status"></footer><button class="primary" id="save">Lưu cấu hình</button></div>
-<details><summary>Cách tính và giới hạn</summary><p>Đây là mức khởi điểm do tác giả đề xuất theo tỉ lệ khung hình, không phải số đo thực nghiệm hay cài đặt chính thức. Máy cùng tỉ lệ có thể nhận cùng gợi ý. Kích thước nút là phần trăm trong trò chơi, vòng tròn chỉ minh họa vị trí. X/Y không xác định độ nhạy. Hãy dùng ảnh gốc chưa cắt để đo và nhập các giá trị vào game thủ công. Khi lưu, chỉ các số và tên máy được giữ trên trình duyệt này.</p></details></section></main>
+<details><summary>Cách tính và giới hạn</summary><p>Đây là mức khởi điểm do tác giả đề xuất theo tỉ lệ khung hình, không phải số đo thực nghiệm hay cài đặt chính thức. Máy cùng tỉ lệ có thể nhận cùng gợi ý. Kích thước nút là phần trăm trong trò chơi, vòng tròn chỉ minh họa vị trí. X/Y cho biết khoảng trống để vuốt lên và khoảng cách đến mép. Gợi ý dùng hai khoảng này để điều chỉnh nhẹ độ nhạy và cỡ nút. Các tùy chọn chỉ thay đổi con số đề xuất, không sửa độ giật hay độ tản đạn trong game. Hãy dùng ảnh gốc chưa cắt để đo và nhập các giá trị vào game thủ công. Khi lưu, chỉ các số và tên máy được giữ trên trình duyệt này.</p></details></section></main>
 <script>
 const $=id=>document.getElementById(id), c=$('scene').getContext('2d');
 let seed=57;function rnd(){return (seed=seed*16807%2147483647)/2147483647}
@@ -36,10 +53,10 @@ const read=k=>{try{return JSON.parse(localStorage.getItem('dt2:'+k))}catch{retur
 function enter(ok){$('gate').hidden=$('by').hidden=ok;$('app').hidden=$('logout').hidden=!ok}
 $('eye').onclick=()=>{$('pw').type=$('pw').type==='text'?'password':'text';$('eye').textContent=$('pw').type==='text'?'Ẩn':'Hiện'}
 $('login').onsubmit=e=>{e.preventDefault();if($('user').value.trim()!=='ducthinh'||$('pw').value!=='ducthinh')return $('error').textContent='Sai tài khoản hoặc mật khẩu.';if(!write('auth',$('keep').checked))$('notice').textContent='Trình duyệt đang chặn lưu dữ liệu.';enter(true);$('pw').value='';$('error').textContent=''}
-$('logout').onclick=()=>{write('auth',false);enter(false)}
+$('logout').onclick=()=>{write('auth',false);clearSearch();enter(false)}
 enter(read('auth')===true)
-const db=new Map(),norm=s=>s.toLowerCase().replace(/\+/g,'plus').replace(/[^a-z0-9]/g,'').replace(/^(apple|samsung|xiaomi)(?=iphone|galaxy|redmi|poco)/,'').replace(/^galaxy/,'').replace(/^ip(hone)?(?=\d)/,'').replace(/(\d)pm$/,'$1promax')
-function add(prefix,w,h,list){for(let s of list.split('|')){let name=prefix+' '+s;db.set(norm(name),[name,w,h])}}
+const db=new Map(),norm=s=>s.replace(/×/g,'x').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\+/g,'plus').replace(/[^a-z0-9]/g,'')
+function add(prefix,w,h,list){for(let s of list.split('|')){let name=prefix+' '+s;db.set(norm(name),[name,w,h,prefix.split(' ')[0]])}}
 function ip(w,h,s){add('iPhone',w,h,s)}
 ip(1136,640,'5|5s|5c|SE 2016');ip(1334,750,'6|6s|7|8|SE 2020|SE 2022');ip(1920,1080,'6 Plus|6s Plus|7 Plus|8 Plus');ip(2436,1125,'X|XS|11 Pro');ip(2688,1242,'XS Max|11 Pro Max');ip(1792,828,'XR|11');ip(2340,1080,'12 mini|13 mini');ip(2532,1170,'12|12 Pro|13|13 Pro|14|16e');ip(2778,1284,'12 Pro Max|13 Pro Max|14 Plus');ip(2556,1179,'14 Pro|15|15 Pro|16');ip(2796,1290,'14 Pro Max|15 Plus|15 Pro Max|16 Plus');ip(2622,1206,'16 Pro|17|17 Pro');ip(2868,1320,'16 Pro Max|17 Pro Max');ip(2736,1260,'Air')
 function ss(w,h,s){add('Samsung Galaxy',w,h,s)}
@@ -52,43 +69,191 @@ add('POCO',2400,1080,'X3 NFC|X3 Pro|X4 Pro 5G|X5|X5 Pro|F3|F4|F5|M3');add('POCO'
 add('Xiaomi',2400,1080,'11T|11T Pro|12|12X|12 Lite|13');add('Xiaomi',2712,1220,'12T|12T Pro|13T|13T Pro|14T|14T Pro')
 add('OPPO',1600,720,'A15|A16|A17|A31|A53|A54|A57|A58 5G');add('OPPO',2400,1080,'A74|A78 4G|Reno5|Reno6 5G|Reno7|Reno8 5G|Reno10 5G')
 add('vivo',1600,720,'Y12s|Y15s|Y16|Y20|Y21|Y22');add('vivo',2408,1080,'Y33s|Y35|Y36');add('realme',1600,720,'C11|C12|C15|C21|C25|C30|C31|C33');add('realme',2400,1080,'6|7|8|9|10|GT Neo 2');add('Google Pixel',2400,1080,'6|6a|7|7a|8a');add('OnePlus',2400,1080,'8|8T|9|Nord|Nord 2')
-for(const d of read('extra')||[])db.set(norm(d[0]),d)
+ss(2400,1080,'A32 4G|A52 5G|A53 5G|M31s|M51|F62|M52 5G|M53 5G|S20 FE 5G|S21 FE 5G|A71 5G|A72 4G')
+ss(2340,1080,'A40|A50s|A60|M20|M21|M30|M30s|M31|A15 5G|A16 5G|A25 5G|A26 5G|A34 5G|A35 5G|A36 5G|A54 5G|A55 5G|A56 5G|M34 5G|M35 5G')
+ss(1600,720,'A02s|A03 Core|A04e|A06|A12 Nacho|A21|A22 4G|A32 5G|A42 5G|M12|M13 5G|F12')
+ss(2408,1080,'A22 5G|A23|A23 5G|M13|M14 5G|F14 5G')
+ss(2400,1080,'A70|A33 5G|A05s');ss(2960,1440,'S8|S8+|S9|S9+|Note 8|Note 9');ss(3040,1440,'S10|S10+|S10 5G|Note 10+');ss(2280,1080,'S10e|Note 10');ss(3088,1440,'Note 20 Ultra');ss(2400,1080,'Note 20')
+add('Redmi',2340,1080,'Note 7|Note 7 Pro|Note 8|Note 8 Pro|Note 8T|9|K20|K20 Pro')
+add('Redmi',2400,1080,'Note 9S|Note 9 Pro Max|Note 9T|Note 10 5G|Note 10 Pro Max|Note 11S|Note 11 Pro 5G|Note 11 Pro+ 5G|Note 12 5G|Note 12 Pro|Note 12 Pro+ 5G|Note 12S|Note 13 Pro 4G|Note 14 Pro 4G|K30|K30 Pro|K40|K40 Pro|K40S|10 2022')
+add('Redmi',2460,1080,'12|12 5G|13|13 5G');add('Redmi',1600,720,'8|8A|9i|9AT|A1|A1+|A2|A2+');add('Redmi',1650,720,'13C|13C 5G|A3');add('Redmi',1640,720,'14C|A5');add('Redmi',3200,1440,'K50|K50 Pro|K60|K60 Pro|K70|K70 Pro|K80|K80 Pro')
+add('POCO',2400,1080,'X3|X3 GT|M4 Pro|M4 Pro 5G|M5s|F2 Pro|F4 GT|F3 GT');add('POCO',3200,1440,'F5 Pro|F6 Pro|F7 Pro|F7 Ultra');add('POCO',1600,720,'C3|C31|C40|C50|C51|C55');add('POCO',1650,720,'C65');add('POCO',1640,720,'C75')
+add('Xiaomi',3200,1440,'Mi 11|Mi 11 Ultra|12 Pro|13 Pro|13 Ultra|14 Pro|14 Ultra|15 Ultra');add('Xiaomi',2670,1200,'14|15');add('Xiaomi',2400,1080,'Mi 10T|Mi 10T Pro|Mi 11 Lite|11 Lite 5G NE|13 Lite')
+add('OPPO',1600,720,'A15s|A16k|A16s|A17k|A33|A53s|A55|A57s|A76|A77 5G|A78 5G|A5 2020|A9 2020')
+add('OPPO',1612,720,'A18|A38|A58 5G');add('OPPO',2400,1080,'Reno3|Reno3 Pro|Reno4|Reno4 Pro|Reno5 5G|Reno6 Z|Reno7 5G|Reno7 Z 5G|Reno8 Z 5G|Reno8 T|A74 5G|A95|Find X5')
+add('OPPO',2412,1080,'A58 4G|A79 5G|A98 5G|Reno8 T 5G|Reno10 Pro 5G|Reno11 5G|Reno11 F 5G|Reno12 5G|Reno12 Pro 5G|Reno12 F 5G')
+add('vivo',1600,720,'Y01|Y02|Y02s|Y20s|Y21s|Y22s|Y30')
+add('vivo',2400,1080,'V20|V20 SE|V23 5G|V25 5G|V27 5G|V29e|V30e|Y50');add('vivo',2408,1080,'Y33t|Y53s|Y55|Y75 5G|V21 5G|V23e');add('vivo',2800,1260,'V29|V30|V40')
+add('realme',1600,720,'C11 2021|C20|C21Y|C25s|C30s|Narzo 30A|Narzo 50A|5|5i|6i|7i')
+add('realme',2400,1080,'6 Pro|7 Pro|8 Pro|9 Pro+|GT|GT Master Edition|GT Neo 3|GT Neo 3T|GT 2');add('realme',2412,1080,'8i|9i|9 Pro|10 Pro|11 Pro|11 Pro+|12 Pro|12 Pro+|C55|C67 4G|Narzo 50')
+add('Google Pixel',2400,1080,'5|5a');add('Google Pixel',2424,1080,'9|9a');add('Google Pixel',2400,1080,'8a');add('Google Pixel',3120,1440,'6 Pro|7 Pro');add('Google Pixel',2400,1080,'6a');add('Google Pixel',2400,1080,'7a')
+add('OnePlus',2400,1080,'7T|8T|9R|9RT|Nord CE|Nord CE 2|Nord 2T');add('OnePlus',3216,1440,'9 Pro|10 Pro|11');add('OnePlus',3168,1440,'8 Pro');add('OnePlus',2400,1080,'10T')
+add('ASUS ROG Phone',2448,1080,'5|5s|5 Ultimate|6|6 Pro|6D|7|7 Ultimate');add('ASUS ROG Phone',2400,1080,'8|8 Pro|9|9 Pro')
+add('Infinix',2460,1080,'Hot 30|Hot 40|Hot 40 Pro|Note 30|Note 30 Pro|Note 30 5G');add('Infinix',2436,1080,'Note 40|Note 40 Pro|GT 20 Pro')
+add('TECNO',2460,1080,'Pova 5|Pova 5 Pro|Spark 10 Pro');add('TECNO',2436,1080,'Pova 6 Pro|Spark 20 Pro+|Camon 30')
+add('HONOR',2412,1080,'X9|X8');add('Huawei',2340,1080,'P30|P30 Pro|Mate 20|Nova 3i|Nova 5T|Y9 2019');add('Sony Xperia',2520,1080,'5|5 II|5 III|5 IV|5 V|10 II|10 III|10 IV|10 V|10 VI')
+add('Motorola Moto',2400,1080,'G71 5G|G72|G82|G84|G52|G32')
+function pads(w,h,names){
+ for(let n of names.split('|')){let title='iPad '+n;db.set(norm(title),[title,w,h,'iPad','iPadOS'])}
+}
+pads(2048,1536,'3|4|5|6|Air 1|Air 2|mini 2|mini 3|mini 4|mini 5|Pro 9.7')
+pads(2224,1668,'Air 3|Pro 10.5')
+pads(2160,1620,'7|8|9')
+pads(2360,1640,'10|11 (A16)|Air 4|Air 5|Air 11 M2|Air 11 M3|Air 11 M4')
+pads(2266,1488,'mini 6|mini 7 (A17 Pro)')
+pads(2732,2048,'Air 13 M2|Air 13 M3|Air 13 M4|Pro 12.9 2015|Pro 12.9 2017|Pro 12.9 2018|Pro 12.9 2020|Pro 12.9 M1|Pro 12.9 M2')
+pads(2388,1668,'Pro 11 2018|Pro 11 2020|Pro 11 M1|Pro 11 M2')
+pads(2420,1668,'Pro 11 M4|Pro 11 M5')
+pads(2752,2064,'Pro 13 M4|Pro 13 M5')
+for(let res of '1024x768 1280x720 1280x800 1280x960 1280x1024 1360x768 1366x768 1440x900 1440x1080 1536x864 1600x900 1600x1000 1680x1050 1920x1080 1920x1200 2160x1440 2304x1440 2560x1080 2560x1440 2560x1600 2880x1800 3200x1800 3440x1440 3840x1600 3840x2160 3840x2400 5120x1440 5120x2880'.split(' ')){
+ let [w,h]=res.split('x').map(Number),title='PC '+w+' × '+h
+ db.set(norm(title),[title,w,h,'PC','PC'])
+}
+function os(d){return d[4]|| (d[3]==='iPhone'?'iOS':'Android')}
+function series(d){
+ if(os(d)==='PC'){let [_,w,h]=d;return w/h>2?'Siêu rộng':w*9===h*16?'16:9':w*10===h*16?'16:10':w*3===h*4?'4:3':'Tỉ lệ khác'}
+ if(os(d)==='iPadOS')return d[0].match(/^iPad (Air|Pro|mini)/)?.[0]||'iPad tiêu chuẩn'
+ let n=d[0].slice(d[3].length).trim().replace(/^Galaxy /,'')
+ return d[3]==='iPhone'?'iPhone '+(n.match(/^([0-9]+|X|SE)/)?.[1]||n):n.match(/^(ROG Phone|Note|Reno|Find|Pixel|Xperia|Moto|Nova|Mate|Nord|Narzo|Redmi|Spark|Camon|Pova|Hot|GT|Mi|[a-z]+)/i)?.[0]||'Dòng số'
+}
+for(let d of read('v3extra')||[])db.set(norm(d[0]),d)
+let busy=false,delta=Array(7).fill(0),suggested=[],active=new Set(),platform='',pending='',ticket=0
+const effects=[
+ ['Giảm rung',[-6,-7,-8,-8,-5,0,2]],
+ ['Giảm lố tâm',[-10,-9,-6,-5,-3,-3,1]],
+ ['Giảm nặng tâm súng',[9,8,6,5,3,4,-2]],
+ ['Giảm lạc đạn',[-3,-5,-7,-9,-5,0,1]]
+]
 const labels=['Nhìn xung quanh','Ống ngắm hồng tâm','Ống ngắm 2x','Ống ngắm 4x','Ống ngắm súng ngắm','Nút camera tự do','Kích thước nút bắn']
 let model,W,H,px,py,photoURL
-const ranges=labels.map((s,i)=>{let div=document.createElement('div');div.className='slider';div.innerHTML='<div class="row">'+s+'<output></output></div><input type="range" aria-label="'+s+'" min="'+(i===6?1:0)+'" max="'+(i===6?100:200)+'">';$(i===6?'size':'sliders').append(div);let a=div.lastChild;a.oninput=()=>{div.querySelector('output').textContent=a.value+(i===6?'%':'');if(i===6)$('mark').style.width=(4+Number(a.value)*.11)+'%';$('saved').textContent='Chưa lưu thay đổi'};return a})
-function point(x,y,kind){px=Math.min(W-1,Math.max(0,Math.round(x)));py=Math.min(H-1,Math.max(0,Math.round(y)));$('x').value=px;$('y').value=py;$('mark').style.left=100*px/(W-1)+'%';$('mark').style.top=100*py/(H-1)+'%';$('status').textContent=kind;$('saved').textContent='Chưa lưu thay đổi'}
-function show(d,reset=false,img=null){
-model=d;let [name,w,h]=d,cache=reset?null:read('model:'+norm(name));W=cache?.w||w;H=cache?.h||h
-$('device').textContent=name;$('res').textContent=W+' × '+H+' px • '+(img?'Ảnh HUD':cache?'Đã lưu':'Gợi ý ban đầu')
-$('custom').hidden=true;$('result').hidden=false;$('matches').replaceChildren();$('q').value=name
-if(photoURL)URL.revokeObjectURL(photoURL);photoURL=img;$('photo').hidden=!img;if(img)$('photo').src=img;else $('photo').removeAttribute('src')
-$('map').style.aspectRatio=W+'/'+H;$('x').max=W-1;$('y').max=H-1
-let k=Math.max(-10,Math.min(8,Math.round((W/H-2)*32))),v=cache?.v||[182+k,173+k,162+k,145+k,83+Math.round(k/2),150+k,50-Math.round(k/2)]
-ranges.forEach((r,i)=>{r.value=v[i];r.oninput()});point(cache?.x??(W-1)*.845,cache?.y??(H-1)*.715,cache?'ĐÃ LƯU':'GỢI Ý');$('saved').textContent=cache?'Đã tải cấu hình cá nhân':'Mức tham khảo • Có thể chỉnh tay'
+const ranges=labels.map((s,i)=>{let div=document.createElement('div');div.className='slider';div.innerHTML='<div class="row">'+s+'<output></output></div><input type="range" aria-label="'+s+'" min="'+(i===6?1:0)+'" max="'+(i===6?100:200)+'">';$(i===6?'size':'sliders').append(div);let a=div.lastChild;a.oninput=()=>{if(!busy)delta[i]=+a.value-suggested[i];div.querySelector('output').textContent=a.value+(i===6?'%':'');if(i===6)$('mark').style.width=(4+Number(a.value)*.11)+'%';$('saved').textContent='Chưa lưu thay đổi'};return a})
+function point(x,y,kind){px=Math.min(W-1,Math.max(0,Math.round(x)));py=Math.min(H-1,Math.max(0,Math.round(y)));$('x').value=px;$('y').value=py;$('mark').style.left=100*px/(W-1)+'%';$('mark').style.top=100*py/(H-1)+'%';$('status').textContent=kind;if(!busy)compute();$('saved').textContent='Chưa lưu thay đổi'}
+function compute(){
+ let x=px/(W-1),y=py/(H-1),edge=Math.min(x,1-x)*W/H
+ let k=Math.max(-10,Math.min(8,Math.round((W/H-2)*32)))
+ let lift=Math.max(-5,Math.min(6,Math.round((.715-y)*25))),rim=Math.max(-6,Math.min(2,Math.round((edge-.30)*24)))
+ let v=[182+k+lift,173+k+lift,162+k+Math.round(lift*.7),145+k+Math.round(lift*.5),83+Math.round(k/2),150+k,50-Math.round(k/2)+rim]
+ for(let i of active)v=v.map((a,j)=>a+effects[i][1][j])
+ suggested=v.map((a,i)=>Math.min(i===6?100:200,Math.max(i===6?1:0,a)))
+ busy=true;ranges.forEach((a,i)=>{a.value=Math.max(+a.min,Math.min(+a.max,suggested[i]+delta[i]));a.oninput()});busy=false
+ Array.from($('flags').children).forEach((b,i)=>{b.classList.toggle('on',active.has(i));b.setAttribute('aria-pressed',active.has(i))})
+ const signed=n=>n>0?'+'+n:String(n)
+ $('explain').textContent='Theo X/Y · Cỡ nút '+signed(rim)+' điểm, nhìn xung quanh '+signed(lift)+'. '+(active.size?'Hiệu chỉnh thêm theo thứ tự 6 thanh và cỡ nút · '+[...active].map(i=>effects[i][0]+' ('+effects[i][1].map(signed).join(', ')+')').join(' • '):'Chọn tình trạng để xem mức đề xuất thay đổi.')+(active.has(3)?' Giảm nhạy khi ngắm chỉ hỗ trợ kiểm soát thao tác, không thay đổi độ tản đạn.':'')
 }
-$('save').onclick=()=>{let ok=write('model:'+norm(model[0]),{w:W,h:H,x:px,y:py,v:ranges.map(r=>+r.value)});if(!db.has(norm(model[0]))){db.set(norm(model[0]),model);ok=write('extra',[...(read('extra')||[]),model])&&ok}ok=write('last',norm(model[0]))&&ok;$('saved').textContent=ok?'✓ Đã lưu trên máy này':'Trình duyệt chặn lưu dữ liệu'}
+effects.forEach(([label],i)=>{let b=document.createElement('button');b.textContent=label;b.onclick=()=>{if(active.has(i))active.delete(i);else active.add(i);compute()};$('flags').append(b)})
+$('every').onclick=()=>{active=new Set(effects.keys());compute()}
+$('neutral').onclick=()=>{active.clear();compute()}
+function show(d,reset=false,img=null){
+ ticket++;model=d;let [name,w,h]=d,cache=reset?null:read('v3:'+norm(name));W=cache?.w||w;H=cache?.h||h
+ $('notice').textContent='';$('device').textContent=name;$('specific').textContent=os(d)==='PC'?'Dùng ảnh vùng chơi đã bỏ viền cửa sổ. X/Y tính từ góc trái trên của vùng chơi. Gợi ý dành cho HUD giả lập, không chỉnh DPI chuột.':os(d)==='iPadOS'?'Đo trên ảnh toàn màn hình ngang để khớp HUD iPad.':'';$('res').textContent=os(d)+' • '+W+' × '+H+' px • '+(img?'Ảnh HUD':cache?'Đã lưu':'Gợi ý')
+ $('custom').hidden=true;$('result').hidden=false;$('matches').replaceChildren();$('q').value=name;$('pick').value=name
+ if(photoURL)URL.revokeObjectURL(photoURL);photoURL=img;$('photo').hidden=!img;if(img)$('photo').src=img;else $('photo').removeAttribute('src')
+ $('map').style.aspectRatio=W+'/'+H;$('x').max=W-1;$('y').max=H-1
+ active=new Set(cache?.flags||[]);delta=cache?.delta||Array(7).fill(0)
+ point(cache?.x??(W-1)*.845,cache?.y??(H-1)*.715,cache?'ĐÃ LƯU':'GỢI Ý')
+ $('saved').textContent=cache?'Đã tải cấu hình cá nhân':'Mức tham khảo • Có thể chỉnh tay'
+}
+$('save').onclick=()=>{let key=norm(model[0]),ok=write('v3:'+key,{w:W,h:H,x:px,y:py,flags:[...active],delta})
+ if(!db.has(key)){ok=write('v3extra',[...(read('v3extra')||[]),model])&&ok;db.set(key,model);filters()}
+ ok=write('v3last',key)&&ok;$('saved').textContent=ok?'✓ Đã lưu trên máy này':'Trình duyệt chặn lưu dữ liệu'}
 $('reset').onclick=()=>show(model,true)
 function move(e){let r=$('map').getBoundingClientRect();point((e.clientX-r.left)/r.width*(W-1),(e.clientY-r.top)/r.height*(H-1),'ĐÃ CHỌN')}
 $('map').onpointerdown=e=>{$('map').setPointerCapture(e.pointerId);move(e)}
 $('map').onpointermove=e=>{if($('map').hasPointerCapture(e.pointerId))move(e)}
 for(let id of ['x','y'])$(id).onchange=()=>point(+$('x').value,+$('y').value,'ĐÃ CHỌN')
-$('count').textContent=db.size+' mẫu có sẵn • Máy khác có thể nhập độ phân giải hoặc dùng ảnh HUD.'
-const key=()=>norm($('q').value.trim())
-function suggest(){let k=key();$('matches').replaceChildren();$('notice').textContent='';if(!k)return
-let list=[...db].filter(([s])=>s.includes(k)).sort(([a],[b])=>Number(b.startsWith(k))-Number(a.startsWith(k))||a.length-b.length)
-for(let [,d] of list.slice(0,5)){let btn=document.createElement('button');btn.type='button';btn.textContent=d[0];btn.onclick=()=>show(d);$('matches').append(btn)}}
-$('q').oninput=()=>{$('result').hidden=$('custom').hidden=true;suggest()}
-$('q').onfocus=()=>{$('q').select()}
-document.addEventListener('click',e=>{if(!$('find').contains(e.target))$('matches').replaceChildren()})
-$('find').onsubmit=e=>{e.preventDefault();let k=key();if(!k){$('notice').textContent='Nhập tên máy có chữ hoặc số.';return}
-let d=db.get(k)||db.get(k.replace(/^samsung/,''))||db.get(k.replace(/^xiaomi/,''));if(d)return show(d)
-let hits=[...db].filter(([s])=>s.endsWith(k));if(hits.length===1&&k.length>=3&&['redmi','poco','oppo','vivo','realme','google','oneplus','xiaomi'].includes(hits[0][0].slice(0,-k.length)))return show(hits[0][1])
-$('matches').replaceChildren();$('custom').reset();$('custom').hidden=false;$('result').hidden=true;$('unknown').textContent=$('q').value.trim()}
-$('auto').onclick=()=>{
-const a=Math.round(screen.width*devicePixelRatio),b=Math.round(screen.height*devicePixelRatio)
-$('w').value=Math.max(a,b);$('h').value=Math.min(a,b);$('custom').requestSubmit()
+const all=()=>Array.from(db.values()),val=id=>$(id).value
+function menu(id,title,rows){
+ let field=$(id),prev=field.value;field.replaceChildren(new Option(title,''))
+ for(let v of rows)field.add(new Option(v,v))
+ field.value=rows.includes(prev)?prev:''
 }
-$('custom').onsubmit=e=>{e.preventDefault();if(+$('w').value<=+$('h').value)return $('notice').textContent='Chiều ngang phải lớn hơn chiều cao.';$('notice').textContent='';show([$('q').value.trim(),+$('w').value,+$('h').value],true)}
-for(let id of ['file','newimage'])$(id).onchange=e=>{let f=e.target.files[0];if(!f)return;e.target.value='';let url=URL.createObjectURL(f),img=new Image(),name=id==='file'?model[0]:$('q').value.trim();img.onerror=()=>{URL.revokeObjectURL(url);$('notice').textContent='Hãy chọn ảnh ngang định dạng PNG hoặc JPG.'};img.onload=()=>{if(img.width<=img.height||img.height<2)return img.onerror();$('notice').textContent='';let old=id==='file'?ranges.map(r=>r.value):null;show([name,img.width,img.height],true,url);if(old)ranges.forEach((r,i)=>{r.value=old[i];r.oninput()});$('saved').textContent='Chạm vào tâm nút bắn trên ảnh.'};img.src=url}
-show(db.get(read('last'))||db.get('11promax'))
+const unique=a=>[...new Set(a)].sort((a,b)=>a.localeCompare(b,'vi',{numeric:true}))
+function pool(){return all().filter(d=>(!platform||os(d)===platform)&&(!val('brand')||d[3]===val('brand'))&&(!val('line')||series(d)===val('line')))}
+function filters(){
+ let set=all().filter(d=>!platform||os(d)===platform)
+ menu('brand','Tất cả hãng',unique(set.map(d=>d[3])))
+ menu('line','Tất cả dòng',unique(set.filter(d=>!val('brand')||d[3]===val('brand')).map(series)))
+ menu('pick','Chọn tên máy',unique(pool().map(d=>d[0])))
+ $('hint').textContent=platform==='PC'?'Chọn độ phân giải vùng chơi trong giả lập hoặc nhập chiều ngang × chiều cao.':platform==='iPadOS'?'Chọn iPad, iPad Air, mini hoặc Pro theo đời và kích thước màn hình.':''
+ $('q').placeholder=platform==='PC'?'VD 1920x1080':platform==='iPadOS'?'VD iPad Air 5':'Hoặc gõ tên máy…'
+ $('count').textContent=pool().length+' / '+db.size+' mẫu • Máy ngoài danh sách có thể dùng ảnh HUD.'
+ document.querySelectorAll('[data-os]').forEach(b=>b.classList.toggle('on',b.dataset.os===platform))
+}
+function hide(){ticket++;$('result').hidden=$('custom').hidden=true;$('notice').textContent='';$('matches').replaceChildren();$('pick').value='';model=null}
+function clearSearch(){hide();platform='';$('q').value=$('brand').value=$('line').value='';filters()}
+$('clear').onclick=clearSearch
+document.querySelectorAll('[data-os]').forEach(b=>b.onclick=()=>{clearSearch();platform=b.dataset.os;filters()})
+for(let id of ['brand','line'])$(id).onchange=()=>{hide();$('q').value='';if(id==='brand')$('line').value='';filters()}
+$('pick').onchange=()=>{let d=db.get(norm(val('pick')));if(d)show(d);else{hide();$('q').value=''}}
+function aliases(d){
+ let full=norm(d[0]),suffix=full.slice(norm(d[3]).length).replace(/^galaxy/,'')
+ if(os(d)==='iPadOS'){
+  let a=[full,'apple'+full,full.replace(/a16$|a17pro$/,'')]
+  if(full==='ipad11a16')a.push('ipada16')
+  if(full==='ipadmini7a17pro')a.push('ipadminia17pro')
+  let m=full.match(/^ipad(air|pro)(11|13|129)m([1-5])$/)
+  if(m)a.push('ipad'+m[1]+'m'+m[3]+m[2],'ipad'+m[1]+'m'+m[3])
+  if(platform==='iPadOS'||val('brand')==='iPad')a.push(...a.map(v=>v.replace(/^ipad/,'')))
+  return a
+ }
+ if(os(d)==='PC'){
+  let a=[full,suffix,'pc'+suffix,'laptop'+suffix]
+  const presets={'1920x1080':['fullhd','fhd','1080p'],'2560x1440':['qhd','1440p'],'3840x2160':['4k','uhd','2160p'],'1280x720':['720p']}
+  for(let n of presets[suffix]||[])a.push(n,'pc'+n)
+  return a
+ }
+ if(os(d)==='iOS')return [full,'apple'+full,'ip'+suffix,'ip'+suffix.replace('promax','pm'),suffix,suffix.replace('promax','pm')]
+ let a=[full,suffix]
+ if(d[3]==='Samsung')a.push('samsung'+suffix,'galaxy'+suffix)
+ if(['Redmi','POCO'].includes(d[3]))a.push('xiaomi'+full)
+ if(d[3]==='Google')a.push(suffix.replace('pixel',''))
+ return a
+}
+function detected(k){
+ if(/^(apple)?ipad/.test(k))return 'iPadOS'
+ if(/^(pc|laptop|desktop|windows|\d{3,5}x\d{3,5})/.test(k))return 'PC'
+ if(/^(appleiphone|iphone|ip\d|ios)/.test(k))return 'iOS'
+ if(/^(android|galaxy|samsung|oppo|vivo|redmi|xiaomi|poco|realme)/.test(k))return 'Android'
+ return ''
+}
+function query(raw){
+ let k=norm(raw).replace(/^(android|ios)(?=.)/,'')
+ let apple=/^(apple|iphone|ip\d|ios)/.test(norm(raw)),android=/^android/.test(norm(raw))||platform==='Android'
+ let wanted=detected(norm(raw));let scoped=pool().filter(d=>wanted?os(d)===wanted:os(d)==='iOS'? !android&&(apple||platform==='iOS'||val('brand')==='iPhone'||/^\d+(promax|pro|pm|mini|plus)$/.test(k)):!apple)
+ let exact=[],partial=[]
+ for(let d of scoped){let a=aliases(d);if(a.includes(k))exact.push(d);else if(a.some(v=>v.includes(k)))partial.push(d)}
+ return {exact,partial}
+}
+function list(rows){$('matches').replaceChildren();for(let d of rows.slice(0,60)){let b=document.createElement('button');b.type='button';b.textContent=d[0];b.onclick=()=>show(d);$('matches').append(b)}}
+$('q').oninput=()=>{hide();if(norm(val('q'))){let {exact,partial}=query(val('q'));list(exact.concat(partial))}}
+$('q').onfocus=()=>$('q').select()
+document.addEventListener('click',e=>{if(!$('find').contains(e.target))$('matches').replaceChildren()})
+$('find').onsubmit=e=>{
+ e.preventDefault();let raw=val('q').trim(),k=norm(raw);hide()
+ if(!k)return $('notice').textContent='Nhập tên máy có chữ hoặc số.'
+ let {exact,partial}=query(raw)
+ if(platform!=='iPadOS'&&/^(android)?\d+$/.test(k)&&!val('brand')&&platform!=='iOS'){list(exact.concat(partial));$('notice').textContent='Hãy chọn hãng hoặc nhập tên đầy đủ để tránh nhầm máy.';return}
+ if(exact.length===1){show(exact[0]);return}
+ if(exact.length||partial.length){list(exact.length?exact:partial);$('notice').textContent='Chọn đúng mẫu trong danh sách hoặc nhập thêm tên hãng.';return}
+ if(platform&&detected(k)&&platform!==detected(k)||all().some(d=>norm(d[0])===k||aliases(d).includes(k)&&!pool().includes(d))||platform==='Android'&&/^(apple|iphone|ip\d|ios)/.test(k)||platform==='iOS'&&/^(android|samsung|oppo|vivo|redmi|xiaomi|poco|realme)/.test(k))return $('notice').textContent='Tên máy không khớp bộ lọc. Bấm Chọn lại để tìm trên tất cả hãng.'
+ pending=raw
+ let dims=k.match(/^(?:pc|laptop)?(\d{3,5})x(\d{3,5})$/)
+ if(dims&&+dims[1]>+dims[2]&&+dims[1]<=30000)return custom(+dims[1],+dims[2])
+ $('custom').reset();$('custom').hidden=false;$('unknown').textContent=raw
+}
+function custom(w,h,img=null){
+ let system=platform||detected(norm(pending))||({iPad:'iPadOS',PC:'PC',iPhone:'iOS'})[val('brand')]||'Android'
+ show([pending,w,h,val('brand')||({iPadOS:'iPad',PC:'PC'})[system]||'Máy đã thêm',system],true,img)
+}
+$('auto').onclick=()=>{const a=Math.round(screen.width*devicePixelRatio),b=Math.round(screen.height*devicePixelRatio);$('w').value=Math.max(a,b);$('h').value=Math.min(a,b);$('custom').requestSubmit()}
+$('custom').onsubmit=e=>{e.preventDefault();if(+val('w')<=+val('h'))return $('notice').textContent='Chiều ngang phải lớn hơn chiều cao.';custom(+val('w'),+val('h'))}
+for(let id of ['file','newimage'])$(id).onchange=e=>{
+ let f=e.target.files[0];if(!f)return;e.target.value='';let url=URL.createObjectURL(f),img=new Image(),t=++ticket
+ img.onerror=()=>{URL.revokeObjectURL(url);if(t===ticket)$('notice').textContent='Hãy chọn ảnh ngang định dạng PNG hoặc JPG.'}
+ img.onload=()=>{if(t!==ticket)return URL.revokeObjectURL(url);if(img.width<=img.height||img.height<2)return img.onerror()
+ if(id==='file'){let old=active,adjust=delta;show([model[0],img.width,img.height,model[3],os(model)],true,url);active=old;delta=adjust;compute()}else custom(img.width,img.height,url)
+ $('saved').textContent='Chạm vào tâm nút bắn trên ảnh.'};img.src=url}
+clearSearch()
+let previous=db.get(read('v3last'));if(previous&&read('auth')===true)show(previous)
 </script></html>
+
